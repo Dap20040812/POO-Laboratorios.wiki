@@ -54,6 +54,20 @@ comment2.text=\r\n\ \r\n\ Esta\ subclase\ tiene\ como\ funci\u00F3n\ de\ a\u00F1
 
 numComments=3
 
+### Block
+
+comment0.target=Block
+
+comment0.text=\r\n\ Esta\ clase\ define\ el\ objeto\ del\ bloque.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
+
+comment1.params=
+
+comment1.target=void\ act()
+
+comment1.text=\r\n\ Esta\ subclase\ permite\ difinir\ todos\ las\ acciones\ del\ bloque.\r\n\ \r\n
+
+numComments=2
+
 
 
 ## Evidencia 
