@@ -1,9 +1,10 @@
 # Welcome to the POO-Laboratorios wiki!
 
-## INTEGRANTES
-* Jose Luis Tovar Mosquera
-* Daniel Barco Lopez
-* Diego Alejandro Prado Prieto
+PROJECT TITLE: Juego Pizza Laboratorios 
+PURPOSE OF PROJECT: Aprender el funcionamiento de la programción orientada a objetos
+VERSION or DATE: 0.1
+AUTHORS:
+
 
 
 
