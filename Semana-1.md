@@ -36,7 +36,6 @@ El comportamiento de cada instancia está determinado por el código fuente de s
 ## Documetación 
 
 ### RobotWorld
-#BlueJ class context
 comment0.target=RobotWorld
 comment0.text=\r\n\ Esta\ clase\ se\ encarga\ de\ definir\ el\ escenario\ del\ juego.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
 comment1.params=
