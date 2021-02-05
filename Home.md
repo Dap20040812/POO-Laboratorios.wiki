@@ -1,4 +1,4 @@
-# ### Welcome to the POO-Laboratorios wiki!
+# Welcome to the POO-Laboratorios wiki!
 
 ## INTEGRANTES
 * Jose Luis Tovar Mosquera
