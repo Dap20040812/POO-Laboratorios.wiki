@@ -68,6 +68,80 @@ comment1.text=\r\n\ Esta\ subclase\ permite\ difinir\ todos\ las\ acciones\ del\
 
 numComments=2
 
+### Home
+comment0.target=Home
+
+comment0.text=\r\n\ Esta\ clase\ define\ el\ objeto\ de\ la\ casa.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
+
+comment1.params=
+
+comment1.target=void\ act()
+
+comment1.text=\r\n\ Act\ -\ do\ whatever\ the\ Home\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+
+numComments=2
+
+### Pizza
+
+comment0.target=Pizza
+
+comment0.text=\r\n\ Esta\ clase\ define\ el\ objeto\ de\ la\ pizza.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
+
+comment1.params=
+
+comment1.target=void\ act()
+
+comment1.text=\r\n\ Act\ -\ do\ whatever\ the\ Pizza\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+
+numComments=2
+
+### Robot
+
+comment0.target=Robot
+
+comment0.text=\r\n\ Esta\ clase\ define\ el\ objeto\ del\ Robot.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
+
+comment1.params=
+
+comment1.target=void\ act()
+
+comment1.text=\r\n\ Esta\ subclase\ permite\ difinir\ todos\ las\ acciones\ del\ bloque.\r\n\ \r\n
+
+comment2.params=
+
+comment2.target=void\ robotMovement()
+
+comment2.text=\r\n\ Esta\ subclase\ se\ encarga\ de\ generar\ el\ movimiento\ del\ robot.\r\n\ \r\n
+
+numComments=3
+
+### Scorepanel
+
+comment0.target=Scorepanel
+
+comment0.text=\r\n\ Esta\ clase\ define\ el\ objeto\ del\ panel.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
+
+comment1.params=
+
+comment1.target=void\ act()
+
+comment1.text=\r\n\ Act\ -\ do\ whatever\ the\ Scorepanel\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+
+numComments=2
+
+### Wall
+
+comment0.target=Wall
+
+comment0.text=\r\n\ Esta\ clase\ define\ el\ objeto\ del\ Muro.\r\n\ \r\n\ @author\ Diego\ Prado\r\n\ @version\ 0.1\r\n
+
+comment1.params=
+
+comment1.target=void\ act()
+
+comment1.text=\r\n\ Act\ -\ do\ whatever\ the\ Wall\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+
+numComments=2
 
 
 ## Evidencia 
