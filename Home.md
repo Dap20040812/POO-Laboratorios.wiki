@@ -2,7 +2,7 @@
 
 ### PURPOSE OF PROJECT: Aprender el funcionamiento de la programación orientada a objetos
 
-### VERSION or DATE: 0.2
+### VERSION: 0.2
 
 ## AUTHORS:
 * José Luis Tovar Mosquera
